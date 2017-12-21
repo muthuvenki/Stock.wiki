@@ -7,14 +7,14 @@ Are you struggling to maintain your NSE/BSE stock data locally/internally? Then 
 Stock Apps Features
 
 	1.	User Management – Easy to manage different account under one app
-                ![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-1.png) 
-                ![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-2.png)
+![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-1.png) 
+![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-2.png)
 	2.	Add/Update – Adding and Deleting the stock is very user friendly 
-                ![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-3.png)
-                ![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-4.png)
+![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-3.png)
+![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-4.png)
 	3.	Calculating Current Assets – Once you entered your stocks, It will automatically calculate your portfolio 
                 value with the current stock price value
-                ![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-5.png)
+![](https://github.com/muthuvenki/Stock/blob/master/screenshot/sc-5.png)
 	4.	Simple Application you can run it on your own personal machine without worrying about data privacy because 
                 everything is going to be in your personal machine.
 
